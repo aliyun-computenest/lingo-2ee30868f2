@@ -1,0 +1,134 @@
+{
+  "features": [
+    {
+      "id": 1,
+      "title": "智能自动化",
+      "description": "利用AI驱动的自动化流程，减少手动工作量，提高工作效率。",
+      "icon": "Zap"
+    },
+    {
+      "id": 2,
+      "title": "实时协作",
+      "description": "团队成员可以实时协同工作，无缝沟通，提升项目交付速度。",
+      "icon": "Users"
+    },
+    {
+      "id": 3,
+      "title": "数据分析",
+      "description": "强大的数据分析工具，帮助您洞察业务趋势，做出明智决策。",
+      "icon": "BarChart3"
+    },
+    {
+      "id": 4,
+      "title": "安全保障",
+      "description": "企业级安全防护，保护您的数据隐私和业务安全。",
+      "icon": "Shield"
+    },
+    {
+      "id": 5,
+      "title": "云端集成",
+      "description": "无缝集成主流云服务平台，实现数据互通和统一管理。",
+      "icon": "Cloud"
+    },
+    {
+      "id": 6,
+      "title": "定制化仪表板",
+      "description": "根据您的业务需求自定义仪表板，集中展示关键指标。",
+      "icon": "Layout"
+    }
+  ],
+  "pricingPlans": [
+    {
+      "id": 1,
+      "name": "基础版",
+      "price": "¥99",
+      "period": "每月",
+      "description": "适合小型团队和个人用户",
+      "features": [
+        "最多5个用户",
+        "10GB存储空间",
+        "基础功能",
+        "邮件支持"
+      ],
+      "isPopular": false
+    },
+    {
+      "id": 2,
+      "name": "专业版",
+      "price": "¥299",
+      "period": "每月",
+      "description": "适合中型企业团队",
+      "features": [
+        "最多20个用户",
+        "100GB存储空间",
+        "全部功能",
+        "优先支持",
+        "数据分析报告",
+        "API访问权限"
+      ],
+      "isPopular": true
+    },
+    {
+      "id": 3,
+      "name": "企业版",
+      "price": "定制",
+      "period": "",
+      "description": "适合大型企业和组织",
+      "features": [
+        "无限用户",
+        "无限存储空间",
+        "全部功能",
+        "24/7专属支持",
+        "定制化解决方案",
+        "SLA保障",
+        "专属客户经理"
+      ],
+      "isPopular": false
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "张明",
+      "position": "技术总监，TechCorp",
+      "content": "NexusFlow帮助我们提升了40%的工作效率，团队协作变得更加顺畅。",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80"
+    },
+    {
+      "id": 2,
+      "name": "李华",
+      "position": "运营经理，InnovateCo",
+      "content": "数据分析功能让我们更好地了解客户需求，业务增长显著提升。",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80"
+    },
+    {
+      "id": 3,
+      "name": "王丽",
+      "position": "创始人，StartUpLab",
+      "content": "作为初创公司，NexusFlow为我们提供了企业级的功能，价格却非常合理。",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80"
+    }
+  ],
+  "faq": [
+    {
+      "id": 1,
+      "question": "如何开始使用NexusFlow？",
+      "answer": "注册账户后，您可以立即开始免费试用14天。我们的入门指南会帮助您快速上手。"
+    },
+    {
+      "id": 2,
+      "question": "支持哪些支付方式？",
+      "answer": "我们支持信用卡、借记卡、支付宝、微信支付等多种支付方式。"
+    },
+    {
+      "id": 3,
+      "question": "数据安全性如何保障？",
+      "answer": "我们采用银行级别的加密技术和多重安全措施，确保您的数据安全无忧。"
+    },
+    {
+      "id": 4,
+      "question": "是否提供定制化服务？",
+      "answer": "企业版用户可以享受完全定制化的解决方案，包括功能定制和技术支持。"
+    }
+  ]
+}
